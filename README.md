@@ -1,2 +1,3 @@
 # ESAYVOLT
-EASYVOLT
+
+Repository for the ESAYVOLT project.
